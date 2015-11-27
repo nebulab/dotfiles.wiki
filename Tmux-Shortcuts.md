@@ -1,6 +1,6 @@
 Useful Tmux Shortcuts!
 
-The leader is **CRTL-A**
+The leader is `CRTL-A`
 
 Shortcut | What? |
 --- | ---
