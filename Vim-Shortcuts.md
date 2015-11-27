@@ -1,6 +1,6 @@
 Useful Vim Shortcuts!
 
-The leader is **,**
+The leader is `,`
 
 Shortcut | What? |
 --- | ---
