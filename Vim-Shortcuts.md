@@ -10,4 +10,5 @@ Shortcut | What? |
 `ci` + symbol| Change inner symbol (],},',"...)
 `<leader>r <leader>R` | launch specs on all file, on a single line
 `<c-t>` | open buffers list
+`<c-hjkl>` | move into vim panels
 `<leader><leader>` | switch to next buffer
