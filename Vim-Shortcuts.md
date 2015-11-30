@@ -8,3 +8,4 @@ Shortcut | What? |
 `<leader>Q`| Quit All `:qa`
 `<leader>d`| Close buffer `:bd`
 `ci` + symbol| Change inner symbol (],},',"...)
+`,r ,R` | launch specs on all file, on a single line
