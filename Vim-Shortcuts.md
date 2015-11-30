@@ -9,3 +9,5 @@ Shortcut | What? |
 `<leader>d`| Close buffer `:bd`
 `ci` + symbol| Change inner symbol (],},',"...)
 `<leader>r <leader>R` | launch specs on all file, on a single line
+`<c-t>` | open buffers list
+`<leader><leader>` | switch to next buffer
